@@ -109,7 +109,7 @@ impl EnrichmentPipeline {
                 sig.algorithm_id,
                 sig.algorithm_version,
                 sig.vector,
-                sig.vector_dimension,
+                sig.vector_dimension as i64,
                 metadata_str
             ],
         )?;

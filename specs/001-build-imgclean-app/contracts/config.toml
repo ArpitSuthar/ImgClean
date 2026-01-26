@@ -1,0 +1,29 @@
+# ImgClean Configuration File
+
+[general]
+# Run in dry-run mode by default to prevent accidental data loss
+dry_run_default = true
+# Enable creating backups before deletion
+backup_enabled = true
+# Path to store backups (relative to session or absolute)
+backup_path = "./imgclean_backups"
+
+[ingestion]
+# Use sampling hash (v1.5) for robust change detection
+use_sampling_hash = true
+
+[algorithms]
+# Enabled perceptual hash algorithms
+perceptual = ["phash"] 
+# Enabled ML models
+ml_models = ["mobilenet"]
+
+[thresholds]
+# Similarity threshold (0.0 to 1.0)
+similarity = 0.95
+# Minimum file size to consider "junk" (optional)
+# small_file_bytes = 1024
+
+[orchestration]
+# Strategy: "intersection" (safest), "union" (more dupes), "weighted"
+strategy = "intersection"

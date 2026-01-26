@@ -1,0 +1,35 @@
+# Rust
+/target
+debug/
+release/
+**/*.rs.bk
+*.rlib
+*.prof*
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Environment
+.env*
+
+# Application-specific
+imgclean_backups/
+*.db
+*.db-shm
+*.db-wal
+
+# Temporary specification files
+imgclean_spec.txt
+*_spec.txt
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+
+

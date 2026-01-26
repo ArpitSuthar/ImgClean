@@ -1,0 +1,19 @@
+imgclean [FLAGS] [OPTIONS] <PATH>
+
+FLAGS:
+    --dry-run       Run in dry-run mode (default). No files are deleted.
+    --execute       Execute pending deletions. Requires user confirmation unless --force is used.
+    --force         Skip confirmation prompts (dangerous).
+    --verbose, -v   Verbose logging (-vv for debug).
+    --json          Output results as JSON for scripting.
+    --init-config   Generate a default configuration file.
+
+OPTIONS:
+    --config <FILE>       Path to config file (default: ./imgclean.toml or ~/.config/imgclean/config.toml).
+    --algorithm <ALGO>    Select algorithm: phash, dhash, ahash, whash, or all.
+    --ml-model <MODEL>    Select ML model: mobilenet, clip, or none.
+    --threshold <FLOAT>   Similarity threshold (0.0 - 1.0).
+    --threads <N>         Number of worker threads (default: num_cpus - 1).
+
+ARGS:
+    <PATH>    Root directory to scan for images.

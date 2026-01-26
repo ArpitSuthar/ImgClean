@@ -5,7 +5,7 @@ pub mod walker;
 use self::change_detector::ChangeDetector;
 use self::walker::ImageWalker;
 use crate::db::Database;
-use crate::models::asset::Asset;
+use crate::models::asset::AssetBuilder;
 use crate::utils::hashing::{compute_sampling_hash, compute_sha256};
 use anyhow::Result;
 use std::path::Path;

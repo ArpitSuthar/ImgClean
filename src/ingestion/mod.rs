@@ -103,16 +103,11 @@ impl IngestionPipeline {
             };
             let (width, height, format) = get_image_metadata(path);
 
-            let mut asset = Asset::new(
-                path_str,
-                file_hash,
-                sampling_hash,
-                mtime,
-                size,
-                width,
-                height,
-                format,
-            );
+            let mut asset = AssetBuilder::new(path_str, file_hash, mtime, size)
+                .sampling_hash(sampling_hash)
+                .dimensions(width, height)
+                .format(format)
+                .build();
             asset.scan_timestamp = stats.scan_timestamp;
 
             self.db.insert_asset(&asset)?;

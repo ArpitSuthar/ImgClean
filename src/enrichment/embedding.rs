@@ -6,7 +6,7 @@ pub struct MLEmbeddingScorer;
 impl MLEmbeddingScorer {
     /// Convert byte slice to f32 vector
     fn bytes_to_f32(bytes: &[u8]) -> Result<Vec<f32>> {
-        if bytes.len() % 4 != 0 {
+        if !bytes.len().is_multiple_of(4) {
             bail!("Invalid embedding byte length: must be multiple of 4");
         }
 

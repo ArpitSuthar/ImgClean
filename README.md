@@ -250,10 +250,10 @@ AGPL-3.0 License - see LICENSE file for details
 ## Roadmap
 
 - [ ] CLIP model support for better semantic matching
+- [ ] Deduplication reports (HTML/JSON)
 - [ ] GUI interface (web-based)
 - [ ] Video duplicate detection
 - [ ] Cloud storage integration (S3, Google Drive)
-- [ ] Deduplication reports (HTML/JSON)
 
 ## Support
 

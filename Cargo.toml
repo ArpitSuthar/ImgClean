@@ -5,7 +5,7 @@ edition = "2021"
 authors = ["ImgClean Contributors"]
 description = "Intelligent image cleanup tool - Find and remove duplicate images using perceptual hashing and ML-based semantic matching"
 repository = "https://github.com/ArpitSuthar/imgclean"
-license = "MIT"
+license = "AGPL-3.0-only"
 keywords = ["image", "duplicate", "cleanup", "deduplication", "perceptual-hash"]
 categories = ["command-line-utilities", "multimedia::images"]
 readme = "README.md"
@@ -40,7 +40,7 @@ serde_json = "1.0"
 toml = "0.8"
 
 # Database
-rusqlite = { version = "0.32", features = ["bundled"] }
+rusqlite = { version = "0.38", features = ["bundled"] }
 
 # Filesystem & Hashing
 walkdir = "2.5"

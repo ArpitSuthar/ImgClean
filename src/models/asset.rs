@@ -16,6 +16,7 @@ pub struct Asset {
 }
 
 impl Asset {
+    #[allow(clippy::too_many_arguments)]
     pub fn new(
         path: String,
         file_hash: String,

@@ -93,9 +93,8 @@ pub fn run() -> Result<()> {
 
     // Register scorers based on what was processed
     for algo in &config.algorithms.perceptual {
-        match algo.as_str() {
-            "phash" => analyze.register(PerceptualHashScorer, 1.0),
-            _ => {}
+        if algo.as_str() == "phash" {
+            analyze.register(PerceptualHashScorer, 1.0);
         }
     }
 
